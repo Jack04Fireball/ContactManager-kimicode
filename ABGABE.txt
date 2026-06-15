@@ -1,0 +1,34 @@
+Contact Manager - Semesterprojekt
+=================================
+
+Gruppenmitglieder:
+------------------
+- [Hier Gruppenmitglieder eintragen]
+
+Was funktioniert:
+-----------------
+- Erfassung, Bearbeitung, Aktivierung/Deaktivierung und Löschung von Kunden und Mitarbeitern
+- Automatische Vergabe von Mitarbeiternummern
+- Protokollieren von Notizen zu Kundenkontakten mit Historie
+- Suchfunktionen nach Name, Vorname, Geburtsdatum und Typ (Kunde/Mitarbeiter)
+- Automatisches Speichern und Laden des Datenstamms als JSON im Anwendungsdaten-Verzeichnis
+- Mutationshistorie für Kontaktdaten
+- Login mit Benutzername/Passwort
+- Dashboard mit sinnvollen Kennzahlen
+- Import von Kontakten im CSV-Format (Beispieldatei: sample_import.csv)
+- Unit-Tests mit xUnit
+
+Was nicht funktioniert:
+-----------------------
+- Keine bekannten Einschränkungen
+
+Login:
+------
+Benutzername: admin
+Passwort: admin
+
+Hinweise:
+---------
+- Die Anwendung ist eine Windows-Forms-Applikation in C# / .NET 8.
+- Daten werden automatisch unter %APPDATA%\ContactManager\contactmanager_data.json gespeichert.
+- Für den CSV-Import kann die Datei sample_import.csv als Vorlage verwendet werden.

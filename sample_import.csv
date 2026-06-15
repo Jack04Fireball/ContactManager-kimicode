@@ -1,0 +1,5 @@
+Type,Salutation,Title,FirstName,LastName,DateOfBirth,Gender,BusinessPhone,MobilePhone,Email,Status,Department,AhvNumber,Residence,Nationality,Address,ZipCode,EntryDate,ExitDate,EmploymentRate,Role,ManagementLevel,ApprenticeshipYears,CurrentApprenticeshipYear,BusinessAddress
+Customer,Mr,Dr.,Max,Muster,15.05.1985,Male,+41441234567,+41791234567,max.muster@example.com,Active,,,,,,,,,,,,,,
+Customer,Mrs,,Anna,Beispiel,22.09.1992,Female,+41449876543,+41799876543,anna.beispiel@example.com,Active,,,,,,,,,,,,,,
+Employee,,,Hans,Müller,10.03.1978,Male,,,+41790001111,hans.mueller@example.com,Active,IT,756.1234.5678.90,Zürich,CH,Bahnhofstrasse 1,8001,01.01.2020,,100,Software-Entwickler,2,,,Technoparkstrasse 1
+Employee,,,Laura,Meier,05.11.2002,Female,,,+41792223344,laura.meier@example.com,Active,HR,756.9876.5432.10,Bern,CH,Hauptstrasse 5,3012,01.08.2022,,80,HR-Assistant,0,3,2,Bundesplatz 2

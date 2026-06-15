@@ -1,0 +1,24 @@
+# .NET Build-Artefakte
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+
+# Test-/Coverage-Ergebnisse
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+
+# Laufzeitdaten des Contact Managers (lokaler Datenstamm)
+*.contactmanager.local.json
